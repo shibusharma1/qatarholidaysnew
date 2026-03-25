@@ -8,6 +8,7 @@
 
     {{-- Favicon --}}
     <link rel="icon" type="image/png" href="{{ asset('images/logo.png') }}">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
 
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     <style>
@@ -115,7 +116,13 @@
     <main>
         {{ $slot }}
     </main>
+      {{-- footer --}}
+    @include('layouts.partials.footer')
 
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+    AOS.init();
+</script>
 </body>
 
 </html>
